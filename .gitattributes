@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tritonwer</title>
+</head>
+<body bgcolor="white">
+    <img src="img/1.jpg" width="250">
+    <h1><p style="font-family: Michroma, sans-serif;">Tritonwer . com</p></h1>
+    <h1>youtube</h1>
+    <a href="https://www.youtube.com/@tritonwerXD" target="_blank"> click to go to youtube</a><br>
+    <h2>tritonwer ig</h2>
+    <a href="https://www.instagram.com/tritonwer_offical/" target="_blank">click to go to ig</a>
+    <h2>tritonwer tiktok</h2><br>
+    <a href="https://www.tiktok.com/@tritonwer" target="_blank">click to go to tiktok</a>
+    <h1>my  video</h1>
+    <img src="img/2.png"><br>
+    <a href="https://youtu.be/AXB-ZgEIS5c?si=t6OnMkbnZSLHK0ws" target="_blank">click here</a>
+    <h1> highest view </h1>
+    <img src="img/3.png"><br>
+    <a href="https://youtu.be/5ZeRfNq4cT8?si=9ztIr46I_DLRowTD" target="_blank">click here<br></a>
+    <h1>Tritonwer news</h1>
+    <a href="news today.html">click</a>
+    
+
+    
+</body>
+</html>
